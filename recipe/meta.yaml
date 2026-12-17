@@ -1,5 +1,5 @@
 {% set name = "lsst-sphgeom" %}
-{% set version = "30.2026.4800" %}
+{% set version = "30.2026.5100" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 68717cb026343a3d1c72d7ea4c90d61e6bf1e25f75ab4dcdd48d46c4d76ff191
+  sha256: 157d37bdd95b097016ae90a34da52fa9bb5df7a6a205396ef5bf1e39214e5d9e
 
 build:
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
